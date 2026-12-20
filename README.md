@@ -1,4 +1,4 @@
-# XYZ Labs Bootstrap 5.3 SCSS Framework & Theme Studio (v2.0)
+# Bootcraft
 
 A minimalist, modular, Bootstrap 5.3-based SCSS framework and interactive **Theme Studio** built for **lazy-mode front-end development**.
 
